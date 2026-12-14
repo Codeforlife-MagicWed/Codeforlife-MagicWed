@@ -2,10 +2,10 @@
 
 # Đỗ Hoàng Phúc (`@Codeforlife-MagicWed`)
 
-### AI & Software Engineer · Hybrid RAG · NLP / Computer Vision · Full-Stack AI
+### AI Engineer · Hybrid RAG · LLM Fine-Tuning · NLP & Computer Vision
 
-*Building real-world AI, RAG, NLP/CV, and interactive web systems from first principles.*  
-*Xây dựng sản phẩm AI, Hybrid RAG, NLP/CV và phần mềm tương tác từ nền tảng đến thực tế.*
+*Building real-world AI, Hybrid RAG, LLM fine-tuning, and NLP/CV systems from first principles.*  
+*Xây dựng hệ thống AI, Hybrid RAG, tinh chỉnh LLM và NLP/CV từ nền tảng đến thực tế.*
 
 <br />
 
