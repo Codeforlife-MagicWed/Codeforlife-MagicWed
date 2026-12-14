@@ -2,10 +2,10 @@
 
 # Đỗ Hoàng Phúc (`@Codeforlife-MagicWed`)
 
-### AI Systems Engineer · Agentic AI · LLM Post-Training · Production MLOps
+### AI & Software Engineer · Hybrid RAG · NLP / Computer Vision · Full-Stack AI
 
-*Building grounded AI agents, post-trained LLMs (LoRA & RLVR), GraphRAG retrieval, and production ML serving systems.*  
-*Xây dựng hệ thống Agentic AI có kiểm chứng, Post-Training LLM (LoRA/RLVR), GraphRAG và triển khai AI/ML thực tế.*
+*Building real-world AI, RAG, NLP/CV, and interactive web systems from first principles.*  
+*Xây dựng sản phẩm AI, Hybrid RAG, NLP/CV và phần mềm tương tác từ nền tảng đến thực tế.*
 
 <br />
 
@@ -17,40 +17,15 @@
 
 ---
 
-### Focus & Engineering Stack
+### Core Projects (5 Flagship Builds)
 
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│  01. AGENTIC AI & VOICE     MCP · A2A · AI Gateway · AG-UI · Pipecat       │
-│                             ReAct Loops · Agent Memory · Self-Improvement  │
-├────────────────────────────────────────────────────────────────────────────┤
-│  02. POST-TRAINING & RAG    RLVR (GRPO / DAPO) · LoRA SFT (Qwen3)          │
-│                             GraphRAG · Knowledge Graphs · Hybrid Retrieval │
-├────────────────────────────────────────────────────────────────────────────┤
-│  03. EVALS, SAFETY & MLOPS  pydantic-evals · CI Gates · Blue/Red Guardrails│
-│                             PyTorch → ONNX → NVIDIA Triton · Docker        │
-├────────────────────────────────────────────────────────────────────────────┤
-│  04. FULL-STACK & VISION    TypeScript · React 19 · Vite · Express         │
-│                             Gemini API · WebGL 3D · CatVTON · YOLOv8       │
-└────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-### Flagship Projects
-
-| System | Domain | Highlights | Links |
+| Project | Domain | Architecture & Measured Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **EnergySync** | `Full-Stack AI` | Cognitive time-orchestration engine aligning tasks with biological energy using **Gemini 2.5 Flash**, **React 19**, **TypeScript 5.8**, **Express**, and a Neo-Brutalist desktop pet (*Chrono-Egg*). | [Repo](https://github.com/Codeforlife-MagicWed/EnergySync) · [Live Demo](https://energysync-bdo9.onrender.com/) |
-| **Vietnamese Voice Q&A Agent** | `Voice AI` | Real-time browser Vietnamese voice agent built on **Pipecat** (STT → LLM → TTS) with tool-grounded `search_knowledge` answers to eliminate hallucinations. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day26-DoHoangPhuc-2A202603652-VoiceAgent) |
-| **Multi-Agent MCP + AI Gateway** | `Multi-Agent` | Evidence-driven e-commerce complaint investigation orchestrating multiple agents with **MCP**, **A2A**, **AI Gateway**, **MCP Apps**, and **AG-UI**. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day24-DoHoangPhuc-2A202603652-MCP-A2A-AI-Gateway) |
-| **RLVR Post-Training (GRPO & DAPO)** | `LLM RL` | Fine-tuning **Qwen3.5-2B** with Reinforcement Learning with Verifiable Rewards (**GRPO** vs. **DAPO**) on Vietnamese quantitative inventory reasoning. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day22-DoHoangPhuc-2A202603652-PostTrainingRL) |
-| **Safe Self-Improving Agent** | `Agentic Eval` | Instruction-level self-improvement loop for a bugfix agent with independent validation benchmarks and pre-committed promotion gates. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day23-DoHoangPhuc-2A202603652-Self-Improving-Agents) |
-| **LoRA SFT on Qwen3-0.6B** | `Fine-Tuning` | 4-stage LoRA SFT pipeline (loss-mask audit, training, prompted-base benchmark, adapter export) on synthetic LogiX-VN trajectories. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day21-DoHoangPhuc-2A202603652-LoRASFT) |
-| **GraphRAG & Knowledge Graphs** | `Retrieval` | 6-architecture × 25-query benchmark comparing Flat RAG, Agentic Retrieval, Compiled Wiki, and Knowledge Graphs across a 110-page SDK corpus. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day17-DoHoangPhuc-2A202603652-GraphRagAndKnowledgeGraphs) |
-| **Tiki E-commerce Hybrid RAG** | `Vietnamese RAG` | Vietnamese e-commerce shopping assistant combining hybrid retrieval with instruction-tuned LLMs for product search, comparisons & FAQ lookup. | [Repo](https://github.com/Codeforlife-MagicWed/E-commerce-for-Tiki-with-RAG) |
-| **Đảo Đèn Lồng (Lantern Island)** | `3D WebGL · AI SDLC` | 3-night third-person 3D WebGL adventure game engineered across a 4-phase AI SDLC with ADRs, Puppeteer benchmarks, and Docker. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY12-DoHoangPhuc-2A202603652-AI-SDLC-Dao-Den-Long) |
-| **PyTorch → ONNX → NVIDIA Triton** | `MLOps Serving` | End-to-end model optimization and lean **NVIDIA Triton Inference Server** deployment supporting ONNXRuntime, TensorRT-LLM, and vLLM. | [Repo](https://github.com/Codeforlife-MagicWed/Triton-Inference-Server-Images) |
+| **EnergySync** | `Full-Stack AI` | Gamified cognitive time-orchestration engine aligning tasks with circadian energy states. Zero-exposure **Express** backend proxy to **Gemini 2.5 Flash**, **Gmail OAuth AI Inbox Triage**, Overload Rescue, and physics-enabled **Chrono-Egg** desktop pet (**React 19 · TypeScript 5.8 · Vite 6 · Tailwind v4**). | [Repo](https://github.com/Codeforlife-MagicWed/EnergySync) · [Live Demo](https://energysync-bdo9.onrender.com/) · [Video](https://youtu.be/7_6MmGrXVnc) |
+| **E-commerce Chatbot for Tiki using RAG** | `Hybrid RAG · LoRA` | Vietnamese shopping assistant over **22,102 Tiki products & 116 FAQs**. 5-stage Hybrid RAG (**BGE-M3 + BM25 + RRF** in **Qdrant**) + LoRA fine-tuning (~9,000 samples) comparing PhoGPT-4B, **Qwen1.8 (99/100 real-world queries)**, and **Qwen2.5-7B-Instruct** with strict hallucination controls. | [Repo](https://github.com/Codeforlife-MagicWed/E-commerce-for-Tiki-with-RAG) |
+| **Đảo Đèn Lồng (Lantern Island)** | `3D WebGL · Simulation` | Third-person 3D WebGL adventure across 3 nights with a deterministic 60 tick/s headless simulation cleanly decoupled from **Three.js** (`InstancedMesh`, `CatmullRomCurve3`). **23/23 contract tests**, **59.1 avg FPS** (`16.8 ms` p95 @ `1280×720`), **0 crashes** across 10-night soak test. | [Repo](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY12-DoHoangPhuc-2A202603652-AI-SDLC-Dao-Den-Long) |
+| **Text Emotion Classification** | `NLP · Transformers` | Systematic multi-class emotion classification benchmark on **GoEmotions** progressing from classical ML (**Logistic Regression, SVM**) to fine-tuned Transformers (**BERT-base, RoBERTa, DeBERTa**) with an interactive demo UI. | [Repo](https://github.com/Codeforlife-MagicWed/text_emotion_classification) |
+| **Face Recognition & Tracking** | `Computer Vision` | Real-time webcam face detection, recognition, and tracking pipeline combining **Haar Cascade**, **LBPH**, and **KCF** correlation-filter tracking — optimized for CPU streams with a full technical report. | [Repo](https://github.com/Codeforlife-MagicWed/face_recognition_and_tracking) · [PDF Report](https://github.com/Codeforlife-MagicWed/face_recognition_and_tracking/blob/main/Face_recognition_and_tracking.pdf) |
 
 ---
 
@@ -60,23 +35,25 @@
   <img src="https://img.shields.io/badge/Python-0d1118?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-0d1118?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PyTorch-0d1118?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Qdrant_&_RAG-0d1118?style=flat-square&logo=databricks&logoColor=38bdf8" alt="RAG" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0d1118?style=flat-square&logo=huggingface&logoColor=fbbf24" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/OpenCV-0d1118?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/React_19-0d1118?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Three.js-0d1118?style=flat-square&logo=threedotjs&logoColor=ffffff" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Express-0d1118?style=flat-square&logo=express&logoColor=ffffff" alt="Express" />
+  <img src="https://img.shields.io/badge/Google_Gemini-0d1118?style=flat-square&logo=googlegemini&logoColor=38bdf8" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/ONNX_&_Triton-0d1118?style=flat-square&logo=nvidia&logoColor=76B900" alt="NVIDIA Triton" />
   <img src="https://img.shields.io/badge/Docker-0d1118?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/FastAPI-0d1118?style=flat-square&logo=fastapi&logoColor=34d399" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React_19-0d1118?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-0d1118?style=flat-square&logo=vite&logoColor=a78bfa" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1118?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Google_Gemini-0d1118?style=flat-square&logo=googlegemini&logoColor=38bdf8" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Hugging_Face-0d1118?style=flat-square&logo=huggingface&logoColor=fbbf24" alt="Hugging Face" />
 </p>
 
 ---
 
-### More Specialized Labs & Systems
+### Supporting Repos & Structured Labs
 
-- **Agent Memory & Context Engineering**: [MemorySystems4Agent](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day18-DoHoangPhuc-2A202603652-MemorySystems4Agent) · [RetrievalContext](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY07-2A202603652-DoHoangPhuc-RetrievalContext) · [DataIngestion](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY06-DoHoangPhuc-2A202603652-DataIngestion)
-- **Evaluation, Guardrails & Observability**: [Guardrails-HITL-Responsible-AI](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY11-DoHoangPhuc-2A202603652-Guardrails-HITL-Responsible-AI) · [EvaluationandFailureAnalysis](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY09-DoHoangPhuc-2A202603652-EvaluationandFailureAnalysis) · [Deployment-Benchmark-Observability](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY14-DoHoangPhuc-2A202603652-Deployment-Benchmark-Observability)
-- **Computer Vision, Diffusion & NLP**: [CatVTON-deploy](https://github.com/Codeforlife-MagicWed/CatVTON-deploy) · [multiple_class_detection (YOLOv8)](https://github.com/Codeforlife-MagicWed/multiple_class_detection) · [face_recognition_and_tracking](https://github.com/Codeforlife-MagicWed/face_recognition_and_tracking) · [text_emotion_classification (DeBERTa)](https://github.com/Codeforlife-MagicWed/text_emotion_classification)
+- **MLOps Serving & Computer Vision (Original Repos)**:
+  [Pytorch_to_ONNX](https://github.com/Codeforlife-MagicWed/Pytorch_to_ONNX) · [Deploy-ONNX-model](https://github.com/Codeforlife-MagicWed/Deploy-ONNX-model) · [Triton-Inference-Server-Images](https://github.com/Codeforlife-MagicWed/Triton-Inference-Server-Images) · [CatVTON-deploy](https://github.com/Codeforlife-MagicWed/CatVTON-deploy) · [multiple_class_detection (YOLOv8)](https://github.com/Codeforlife-MagicWed/multiple_class_detection)
+- **AI20K Track 3 Intensive (VinUniversity · Hands-on Coursework Labs)**:
+  Completed structured labs covering [Voice Agent (Pipecat)](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day26-DoHoangPhuc-2A202603652-VoiceAgent), [Multi-Agent MCP & AI Gateway](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day24-DoHoangPhuc-2A202603652-MCP-A2A-AI-Gateway), [RLVR GRPO/DAPO](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day22-DoHoangPhuc-2A202603652-PostTrainingRL), [LoRA SFT](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day21-DoHoangPhuc-2A202603652-LoRASFT), [GraphRAG](https://github.com/Codeforlife-MagicWed/K5-L3A-Track3-Day17-DoHoangPhuc-2A202603652-GraphRagAndKnowledgeGraphs), and [Guardrails & Evals](https://github.com/Codeforlife-MagicWed/K5-L3A-DAY11-DoHoangPhuc-2A202603652-Guardrails-HITL-Responsible-AI).
 
 ---
 
